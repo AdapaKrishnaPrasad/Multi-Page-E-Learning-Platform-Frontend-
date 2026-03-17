@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+    <img src="Images/E-Learning Platform.jpg" alt="E-Learning Platform Banner" class="header-img">
+    </header>
+
+    <nav aria-label="Main navigation">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="courses.html">Courses</a>
+        <a href="quiz.html">Quiz</a>
+        <a href="profile.html">Profile</a>
+    </nav>
+
+    <div class="breadcrumb">
+        <a href="dashboard.html">Dashboard</a> > 
+        <span>Courses</span>
+    </div>
+
+        <main>
+            <section class="container mt-4">
+                <table class="table table-striped table-hover table-bordered">
+                    <thead class="table-dark">
+                    <tr>
+                        <th>Course Name</th>
+                        <th>Total Lessons</th>
+                    </tr>
+                    </thead>
+
+                    <tbody>
+                    <tr>
+                        <td>HTML & CSS</td>
+                        <td>7</td>
+                    </tr>
+
+                    <tr>
+                        <td>JavaScript Basics</td>
+                        <td>7</td>
+                    </tr>
+
+                    <tr>
+                        <td>Bootstrap & jQuery</td>
+                        <td>7</td>
+                    </tr>
+                    </tbody>
+                </table>
+
+                <div class="dashboard-grid" id="coursesContainer"></div>
+            </section>
+        </main>
+
+    <script src="data/courses.js"></script>
+    <script src="js/app.js"></script>
+    <script>renderCourses(); updateProgress();</script>
+    
+     <footer class="footer">
+        <p>
+            <b>© 2026 | E-Learning Platform</b>   |
+            <a href="mailto:info@elearningplatform.com">Email: elearningplatform@gmail.com</a>  |   
+            <a href="tel:+919876543210">Contact: +91 98765 43210</a>
+        </p>
+    </footer>
+    
+</body>
+</html>
